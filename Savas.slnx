@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Savas.Desktop/Savas.Desktop.csproj" />
+  <Project Path="Savas.Library/Savas.Library.csproj" />
+</Solution>
